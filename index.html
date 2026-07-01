@@ -1,0 +1,1449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  
+  <!-- Preconnect to Font Origins ASAP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous"/>
+
+  <!-- Responsive Preloads for LCP Hero Image -->
+  <link rel="preload" as="image" href="./assets/hero-mockup-640.webp" media="(max-width: 640px)"/>
+  <link rel="preload" as="image" href="./assets/hero-mockup-1000.webp" media="(min-width: 641px)"/>
+
+  <link rel="stylesheet" href="./assets/styles-DFp03DS-.css" data-precedence="default"/>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" data-precedence="default"/>
+  <title>La Ciencia del Jabón — Construye un Negocio Rentable de Jabones Artesanales</title>
+  <meta name="author" content="Método P.E.E."/>
+  <meta property="og:type" content="website"/>
+  <meta name="twitter:card" content="summary"/>
+  <meta name="twitter:title" content="La Ciencia del Jabón — Negocio Rentable de Jabones Artesanales"/>
+  <meta name="twitter:description" content="Aprende a fabricar jabones artesanales que realmente venden. Producción, estandarización y escala para transformar tu pasión en un negocio rentable."/>
+  <meta property="og:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/29095ed6-411f-417e-99fe-681b778f086d/id-preview-db509f6b--2a1280d4-f21f-4ed8-b05a-2a49c1bbff2a.lovable.app-1781664356789.png"/>
+  <meta name="twitter:image" content="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/29095ed6-411f-417e-99fe-681b778f086d/id-preview-db509f6b--2a1280d4-f21f-4ed8-b05a-2a49c1bbff2a.lovable.app-1781664356789.png"/>
+  <meta name="description" content="No es más un libro de recetas. Es el sistema para fabricar, vender y escalar un negocio rentable de jabones artesanales. Acceso inmediato."/>
+  <meta property="og:title" content="La Ciencia del Jabón — Negocio Rentable de Jabones"/>
+  <meta property="og:description" content="Aprende a transformar tus jabones en un negocio rentable, sostenible y listo para escalar."/>
+
+  <!-- Facebook Pixel Code -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    
+    const pixelId = '1564174115245973';
+    if (pixelId !== 'YOUR_PIXEL_ID_HERE' && pixelId !== '') {
+      fbq('init', pixelId);
+      fbq('track', 'PageView');
+    }
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none" 
+    src="https://www.facebook.com/tr?id=1564174115245973&ev=PageView&noscript=1"/>
+  </noscript>
+  <style>
+    :root {
+      /* Tipografía */
+      --font-display: 'Fraunces', serif !important;
+      --font-sans: 'Plus Jakarta Sans', sans-serif !important;
+
+      /* Colores Orgánicos Claro */
+      --background: #FCFBF8 !important;
+      --foreground: #2C3E35 !important;
+      --primary: #2C3E35 !important;
+      --primary-foreground: #FCFBF8 !important;
+      --secondary: #F4F2EB !important;
+      --secondary-foreground: #2C3E35 !important;
+      
+      /* Elementos Muted y Bordes */
+      --muted: #F2EFE9 !important;
+      --muted-foreground: #5A6E63 !important;
+      --border: #E6E1D5 !important;
+      --card: #FFFFFF !important;
+      --card-foreground: #2C3E35 !important;
+      
+      /* Degradados */
+      --gradient-primary: linear-gradient(135deg, #2C3E35 0%, #4A6B5D 100%) !important;
+      --gradient-hero: linear-gradient(135deg, #FCFBF8 0%, #F5F3EB 100%) !important;
+      
+      /* Naranja/Coral Cálido de Alta Conversión */
+      --gradient-warm: linear-gradient(135deg, #E2725B 0%, #F2994A 100%) !important;
+      
+      /* Sombras */
+      --shadow-glow: 0 15px 45px -10px rgba(226, 114, 91, 0.35) !important;
+      --shadow-card: 0 10px 30px -5px rgba(44, 62, 53, 0.05) !important;
+      --shadow-soft: 0 4px 20px -5px rgba(44, 62, 53, 0.04) !important;
+    }
+
+    body {
+      background-color: #FCFBF8 !important;
+      color: #2C3E35 !important;
+    }
+
+    h1, h2, h3, h4, .font-display-bono {
+      font-family: 'Fraunces', serif !important;
+      font-weight: 800 !important;
+    }
+
+    /* Ajustar tarjetas traslúcidas */
+    .bg-card\/60 {
+      background-color: rgba(255, 255, 255, 0.85) !important;
+      backdrop-filter: blur(8px) !important;
+    }
+
+    /* Bordes sutiles en tarjetas */
+    .border-primary\/20, .border-border, .border-border\/60 {
+      border-color: #E6E1D5 !important;
+    }
+
+    /* Ajustar textos secundarios */
+    .text-muted-foreground {
+      color: #5A6E63 !important;
+    }
+  </style>
+  <!-- End Facebook Pixel Code -->
+</head>
+<body>
+  <main class="min-h-screen bg-background font-sans text-foreground">
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative overflow-hidden">
+      <div class="absolute inset-0 bg-[image:var(--gradient-hero)] opacity-90" aria-hidden="true"></div>
+      <div class="absolute -top-32 -left-32 h-96 w-96 rounded-full bg-primary/30 blur-3xl" aria-hidden="true"></div>
+      <div class="absolute -bottom-32 -right-20 h-[28rem] w-[28rem] rounded-full bg-accent/40 blur-3xl" aria-hidden="true"></div>
+      
+      <div class="relative mx-auto grid max-w-7xl gap-12 px-6 py-20 md:py-28 lg:grid-cols-2 lg:items-center">
+        <div>
+          
+          <h1 class="mt-6 font-[family-name:var(--font-display)] text-5xl font-black leading-[1.05] tracking-tight text-foreground md:text-6xl lg:text-7xl">
+            Aprender a hacer jabones es fácil. 
+            <span class="bg-[image:var(--gradient-primary)] bg-clip-text text-transparent">Construir un negocio rentable</span> 
+            es lo difícil.
+          </h1>
+          
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground md:text-xl">
+            Te enseñamos a hacer dinero desde casa en 30 días.
+          </p>
+
+
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="https://pay.hotmart.com/W106359729S?off=yra4f64z&checkoutMode=10" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-[image:var(--gradient-primary)] text-primary-foreground shadow-[var(--shadow-glow)] hover:scale-[1.03] hover:shadow-[0_25px_70px_-15px_oklch(0.7_0.18_30/0.6)] transition-[transform,box-shadow] duration-300 h-14 rounded-full px-10 text-base">
+              Quiero escalar mi negocio
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-5 w-5" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <a href="#incluye" class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground h-14 rounded-full px-10 text-base">
+              Ver todo lo que incluye
+            </a>
+          </div>
+          
+          <ul class="mt-8 grid gap-3 sm:grid-cols-2">
+            <li class="flex items-center gap-2 text-sm font-medium text-foreground">
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-success/20 text-success">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-4 w-4" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+              </span>
+              Fabricar como profesional
+            </li>
+            <li class="flex items-center gap-2 text-sm font-medium text-foreground">
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-success/20 text-success">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-4 w-4" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+              </span>
+              Calcular costos reales
+            </li>
+            <li class="flex items-center gap-2 text-sm font-medium text-foreground">
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-success/20 text-success">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-4 w-4" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+              </span>
+              Construir tu marca
+            </li>
+            <li class="flex items-center gap-2 text-sm font-medium text-foreground">
+              <span class="flex h-6 w-6 items-center justify-center rounded-full bg-success/20 text-success">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-4 w-4" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+              </span>
+              Escalar tu producción
+            </li>
+          </ul>
+        </div>
+        
+        <div class="relative">
+          <div class="absolute -inset-4 rounded-[2rem] bg-[image:var(--gradient-primary)] opacity-30 blur-2xl" aria-hidden="true"></div>
+          <picture>
+            <source media="(max-width: 640px)" srcset="./assets/hero-mockup-640.webp" type="image/webp"/>
+            <source media="(min-width: 641px)" srcset="./assets/hero-mockup-1000.webp" type="image/webp"/>
+            <img src="./assets/hero-mockup-1000.webp" alt="La Ciencia del Jabón" width="1280" height="1280" class="relative rounded-[2rem] object-cover shadow-[var(--shadow-glow)]" fetchpriority="high"/>
+          </picture>
+          <div class="relative mt-6 flex justify-center">
+            <span class="inline-flex items-center gap-2 rounded-full border border-primary/20 bg-white/80 px-4 py-2 text-center text-xs font-medium text-foreground/80 shadow-[var(--shadow-soft)] backdrop-blur">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-3.5 w-3.5 text-primary" aria-hidden="true">
+                <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path>
+                <path d="M20 2v4"></path>
+                <path d="M22 4h-4"></path>
+                <circle cx="4" cy="20" r="2"></circle>
+              </svg>
+              Más de 150 páginas de estrategias, procesos y fórmulas · Incluye plantillas y sistema de negocio
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Se identifica Section -->
+    <section id="identifica" class="bg-secondary/40 py-20 md:py-28">
+      <div class="mx-auto max-w-5xl px-6 text-center">
+        <span class="text-sm font-bold uppercase tracking-[0.2em] text-primary">¿Te identificas?</span>
+        <h2 class="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold md:text-5xl">
+          Si te identificas con esto,<br/>
+          <span class="text-primary">esta guía fue creada para ti</span>
+        </h2>
+        
+        <div class="mt-12 grid gap-4 sm:grid-cols-2">
+          <div class="flex items-start gap-3 rounded-2xl bg-card p-5 text-left shadow-[var(--shadow-card)]">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-destructive/15 text-destructive">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x h-5 w-5" aria-hidden="true">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </span>
+            <p class="font-medium">Ya aprendí a hacer jabones, pero vendo poco.</p>
+          </div>
+          
+          <div class="flex items-start gap-3 rounded-2xl bg-card p-5 text-left shadow-[var(--shadow-card)]">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-destructive/15 text-destructive">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x h-5 w-5" aria-hidden="true">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </span>
+            <p class="font-medium">Mis únicos clientes son familiares o amigos.</p>
+          </div>
+          
+          <div class="flex items-start gap-3 rounded-2xl bg-card p-5 text-left shadow-[var(--shadow-card)]">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-destructive/15 text-destructive">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x h-5 w-5" aria-hidden="true">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </span>
+            <p class="font-medium">No sé cuánto gano realmente por cada jabón.</p>
+          </div>
+          
+          <div class="flex items-start gap-3 rounded-2xl bg-card p-5 text-left shadow-[var(--shadow-card)]">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-destructive/15 text-destructive">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x h-5 w-5" aria-hidden="true">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </span>
+            <p class="font-medium">No sé cómo hacer crecer mi negocio.</p>
+          </div>
+          
+          <div class="flex items-start gap-3 rounded-2xl bg-card p-5 text-left shadow-[var(--shadow-card)]">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-destructive/15 text-destructive">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x h-5 w-5" aria-hidden="true">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </span>
+            <p class="font-medium">Mi emprendimiento está estancado.</p>
+          </div>
+          
+          <div class="flex items-start gap-3 rounded-2xl bg-card p-5 text-left shadow-[var(--shadow-card)]">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-destructive/15 text-destructive">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x h-5 w-5" aria-hidden="true">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </span>
+            <p class="font-medium">Trabajo mucho y gano poco.</p>
+          </div>
+          
+          <div class="flex items-start gap-3 rounded-2xl bg-card p-5 text-left shadow-[var(--shadow-card)]">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-destructive/15 text-destructive">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x h-5 w-5" aria-hidden="true">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </span>
+            <p class="font-medium">Ya he comprado otros cursos y sigo sin avanzar.</p>
+          </div>
+          
+          <div class="flex items-start gap-3 rounded-2xl bg-card p-5 text-left shadow-[var(--shadow-card)]">
+            <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-destructive/15 text-destructive">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x h-5 w-5" aria-hidden="true">
+                <path d="M18 6 6 18"></path>
+                <path d="m6 6 12 12"></path>
+              </svg>
+            </span>
+            <p class="font-medium">Quiero ingresos estables, no ventas ocasionales.</p>
+          </div>
+        </div>
+        
+        <p class="mt-10 text-xl font-semibold">No estás sola. <span class="text-destructive">El problema no es tu jabón.</span></p>
+      </div>
+    </section>
+
+    <!-- La Verdad Section -->
+    <section id="verdad" class="py-20 md:py-28">
+      <div class="mx-auto max-w-4xl px-6 text-center">
+        <span class="text-sm font-bold uppercase tracking-[0.2em] text-primary">La verdad incómoda</span>
+        <h2 class="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold md:text-5xl">
+          El problema <span class="text-primary">no es tu jabón</span>
+        </h2>
+        
+        <!-- Contenedor del Reproductor con Fachada (Facade) para Carga Ultra Rápida -->
+        <div id="video-wrapper" class="relative mx-auto mt-8 max-w-2xl aspect-video rounded-3xl overflow-hidden shadow-[var(--shadow-glow)] border border-primary/20 bg-secondary/50 cursor-pointer group">
+          <!-- Fondo estético orgánico -->
+          <div class="absolute inset-0 bg-gradient-to-tr from-primary/10 via-background to-secondary/30 flex flex-col items-center justify-center p-6 text-center transition-all duration-500 group-hover:scale-[1.01]">
+            <!-- Botón de Play Circular Pulsante -->
+            <div class="flex h-20 w-20 items-center justify-center rounded-full bg-primary text-primary-foreground shadow-[var(--shadow-glow)] group-hover:scale-110 transition-transform duration-300 relative">
+              <span class="absolute inset-0 rounded-full bg-primary/30 animate-ping"></span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="currentColor" class="translate-x-0.5">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <p class="mt-6 text-sm font-bold uppercase tracking-widest text-primary/80">Ver la verdad incómoda</p>
+            <p class="mt-1 text-xs text-muted-foreground">Reproducir video explicativo (Duración: 1 min)</p>
+          </div>
+        </div>
+
+        <p class="mt-6 text-lg leading-relaxed text-muted-foreground md:text-xl hidden">
+          La mayoría de los emprendedores cree que necesita otra receta, otro aroma u otro molde. La realidad es que el producto no es el problema.
+        </p>
+        <p class="mt-4 text-lg font-semibold md:text-xl hidden">
+          El problema es que <span class="text-primary">nadie te enseñó a transformar ese producto en una empresa rentable</span>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Transformación Section -->
+    <section id="transformacion" class="bg-secondary/40 py-20 md:py-28">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="text-center">
+          <span class="text-sm font-bold uppercase tracking-[0.2em] text-primary">Tu transformación</span>
+          <h2 class="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold md:text-5xl">
+            De artesana a <span class="bg-[image:var(--gradient-primary)] bg-clip-text text-transparent">dueña de negocio</span>
+          </h2>
+        </div>
+        
+        <div class="mt-12 grid gap-6 md:grid-cols-2">
+          <div class="rounded-3xl border border-destructive/30 bg-card p-8 shadow-[var(--shadow-card)]">
+            <p class="text-xs font-bold uppercase tracking-widest text-destructive">Antes</p>
+            <h3 class="mt-2 font-[family-name:var(--font-display)] text-2xl font-bold">Artesana sin sistema</h3>
+            <ul class="mt-6 space-y-3">
+              <li class="flex items-start gap-3 text-muted-foreground">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-0.5 h-5 w-5 shrink-0 text-destructive" aria-hidden="true">
+                  <path d="M18 6 6 18"></path>
+                  <path d="m6 6 12 12"></path>
+                </svg>
+                Ventas ocasionales y sin control
+              </li>
+              <li class="flex items-start gap-3 text-muted-foreground">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-0.5 h-5 w-5 shrink-0 text-destructive" aria-hidden="true">
+                  <path d="M18 6 6 18"></path>
+                  <path d="m6 6 12 12"></path>
+                </svg>
+                Ingresos variables e impredecibles
+              </li>
+              <li class="flex items-start gap-3 text-muted-foreground">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-0.5 h-5 w-5 shrink-0 text-destructive" aria-hidden="true">
+                  <path d="M18 6 6 18"></path>
+                  <path d="m6 6 12 12"></path>
+                </svg>
+                Cobras sin saber si estás ganando
+              </li>
+              <li class="flex items-start gap-3 text-muted-foreground">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-0.5 h-5 w-5 shrink-0 text-destructive" aria-hidden="true">
+                  <path d="M18 6 6 18"></path>
+                  <path d="m6 6 12 12"></path>
+                </svg>
+                Sin estrategia ni marca propia
+              </li>
+              <li class="flex items-start gap-3 text-muted-foreground">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-0.5 h-5 w-5 shrink-0 text-destructive" aria-hidden="true">
+                  <path d="M18 6 6 18"></path>
+                  <path d="m6 6 12 12"></path>
+                </svg>
+                Negocio estancado en el mismo punto
+              </li>
+            </ul>
+          </div>
+          
+          <div class="rounded-3xl border border-success/40 bg-card p-8 shadow-[var(--shadow-glow)]">
+            <p class="text-xs font-bold uppercase tracking-widest text-success">Después</p>
+            <h3 class="mt-2 font-[family-name:var(--font-display)] text-2xl font-bold">Dueña de un negocio rentable</h3>
+            <ul class="mt-6 space-y-3">
+              <li class="flex items-start gap-3 font-medium">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 h-5 w-5 shrink-0 text-success" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Sistema de ventas constante
+              </li>
+              <li class="flex items-start gap-3 font-medium">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 h-5 w-5 shrink-0 text-success" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Ingresos previsibles todos los meses
+              </li>
+              <li class="flex items-start gap-3 font-medium">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 h-5 w-5 shrink-0 text-success" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Sabes exactamente cuánto ganas
+              </li>
+              <li class="flex items-start gap-3 font-medium">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 h-5 w-5 shrink-0 text-success" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Marca propia y diferenciada
+              </li>
+              <li class="flex items-start gap-3 font-medium">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 h-5 w-5 shrink-0 text-success" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Escalas la producción sin perder calidad
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN COMPARATIVA: ERRORES VS SOLUCIÓN -->
+    <section id="comparativa" class="py-20 md:py-28 bg-background">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="text-center">
+          <span class="text-sm font-bold uppercase tracking-[0.2em] text-primary">Errores comunes vs. Solución</span>
+          <h2 class="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold md:text-5xl">
+            ¿Por qué otros fracasan y cómo <br class="hidden sm:inline"/><span class="text-primary">tú lograrás tener éxito</span>?
+          </h2>
+          <p class="mt-4 text-lg text-muted-foreground">Comparativa directa entre el camino amateur y el método profesional.</p>
+        </div>
+
+        <div class="mt-12 grid gap-8 lg:grid-cols-2">
+          <!-- Tarjeta de Errores -->
+          <div class="rounded-3xl border border-destructive/20 bg-destructive/5 p-6 md:p-8 shadow-[var(--shadow-card)]">
+            <h3 class="font-[family-name:var(--font-display)] text-2xl font-bold text-destructive flex items-center gap-2">
+              <span>⚠️</span> Los Errores del Camino Tradicional
+            </h3>
+            <ul class="mt-6 space-y-6">
+              <li class="flex gap-3">
+                <span class="text-xl font-bold text-destructive shrink-0">1</span>
+                <div>
+                  <h4 class="font-bold text-foreground">Vender por intuición</h4>
+                  <p class="mt-1 text-sm text-muted-foreground">Copiar precios de competidores en redes sociales sin calcular costos reales de ingredientes, mermas o tu propia mano de obra.</p>
+                </div>
+              </li>
+              <li class="flex gap-3">
+                <span class="text-xl font-bold text-destructive shrink-0">2</span>
+                <div>
+                  <h4 class="font-bold text-foreground">Depender del boca a boca</h4>
+                  <p class="mt-1 text-sm text-muted-foreground">Esperar que solo familiares y amigos te compren, en lugar de aprender a crear un canal de ventas activo que atraiga clientes fríos.</p>
+                </div>
+              </li>
+              <li class="flex gap-3">
+                <span class="text-xl font-bold text-destructive shrink-0">3</span>
+                <div>
+                  <h4 class="font-bold text-foreground">Ser una artesana sin marca</h4>
+                  <p class="mt-1 text-sm text-muted-foreground">Vender tus jabones en empaques genéricos sin un posicionamiento único, obligándote a competir únicamente por precio bajo.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Tarjeta de Solución (Premium) -->
+          <div class="rounded-3xl border border-success/30 bg-success/5 p-6 md:p-8 shadow-[var(--shadow-glow)]">
+            <h3 class="font-[family-name:var(--font-display)] text-2xl font-bold text-success flex items-center gap-2">
+              <span>✅</span> La Solución con La Ciencia del Jabón
+            </h3>
+            <ul class="mt-6 space-y-6">
+              <li class="flex gap-3">
+                <span class="text-xl font-bold text-success shrink-0">1</span>
+                <div>
+                  <h4 class="font-bold text-foreground">Sabe exactamente cuánto ganas por cada jabón</h4>
+                  <p class="mt-1 text-sm text-muted-foreground">Conoce exactamente tus costos centavo a centavo con nuestra plantilla y estructura precios con el margen de ganancia real que mereces.</p>
+                </div>
+              </li>
+              <li class="flex gap-3">
+                <span class="text-xl font-bold text-success shrink-0">2</span>
+                <div>
+                  <h4 class="font-bold text-foreground">Sistema de Atracción de Clientes</h4>
+                  <p class="mt-1 text-sm text-muted-foreground">Aprende estrategias probadas para posicionarte en el mercado local y online, atrayendo nuevos compradores interesados todos los días.</p>
+                </div>
+              </li>
+              <li class="flex gap-3">
+                <span class="text-xl font-bold text-success shrink-0">3</span>
+                <div>
+                  <h4 class="font-bold text-foreground">Marca Premium Diferenciada</h4>
+                  <p class="mt-1 text-sm text-muted-foreground">Construye una marca memorable con un concepto diferenciado que las personas reconozcan, valoren y prefieran pagar más por ella.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Botón duplicado de compra -->
+    <div class="flex justify-center -mt-6 mb-16 px-6">
+      <a href="https://pay.hotmart.com/W106359729S?off=yra4f64z&checkoutMode=10" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-[image:var(--gradient-primary)] text-primary-foreground shadow-[var(--shadow-glow)] hover:scale-[1.03] hover:shadow-[0_25px_70px_-15px_oklch(0.7_0.18_30/0.6)] transition-[transform,box-shadow] duration-300 h-14 rounded-full px-10 text-base">
+        Quiero escalar mi negocio hoy
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-5 w-5" aria-hidden="true">
+          <path d="M5 12h14"></path>
+          <path d="m12 5 7 7-7 7"></path>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Lo que vas a conquistar Section -->
+    <section id="conquistas" class="py-20 md:py-28 bg-secondary/20">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="text-center">
+          <span class="text-sm font-bold uppercase tracking-[0.2em] text-primary">Lo que vas a conquistar</span>
+          <h2 class="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold md:text-5xl">
+            Deja de fabricar por hobby. <span class="text-primary">Empieza a operar como empresa.</span>
+          </h2>
+        </div>
+        
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)] transition-transform hover:-translate-y-1">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-[image:var(--gradient-primary)] text-primary-foreground">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calculator h-6 w-6" aria-hidden="true">
+                <rect width="16" height="20" x="4" y="2" rx="2"></rect>
+                <line x1="8" x2="16" y1="6" y2="6"></line>
+                <line x1="16" x2="16" y1="14" y2="18"></line>
+                <path d="M16 10h.01"></path>
+                <path d="M12 10h.01"></path>
+                <path d="M8 10h.01"></path>
+                <path d="M12 14h.01"></path>
+                <path d="M8 14h.01"></path>
+                <path d="M12 18h.01"></path>
+                <path d="M8 18h.01"></path>
+              </svg>
+            </div>
+            <p class="mt-4 font-semibold">Calcula tus costos reales y deja de perder dinero</p>
+          </div>
+          
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)] transition-transform hover:-translate-y-1">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-[image:var(--gradient-primary)] text-primary-foreground">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-badge-dollar-sign h-6 w-6" aria-hidden="true">
+                <path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"></path>
+                <path d="M16 8h-6a2 2 0 1 0 0 4h4a2 2 0 1 1 0 4H8"></path>
+                <path d="M12 18V6"></path>
+              </svg>
+            </div>
+            <p class="mt-4 font-semibold">Define cuánto cobrar para ser rentable</p>
+          </div>
+          
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)] transition-transform hover:-translate-y-1">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-[image:var(--gradient-primary)] text-primary-foreground">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target h-6 w-6" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="6"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+              </svg>
+            </div>
+            <p class="mt-4 font-semibold">Crea una marca diferenciada en el mercado</p>
+          </div>
+          
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)] transition-transform hover:-translate-y-1">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-[image:var(--gradient-primary)] text-primary-foreground">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building2 lucide-building-2 h-6 w-6" aria-hidden="true">
+                <path d="M10 12h4"></path>
+                <path d="M10 8h4"></path>
+                <path d="M14 21v-3a2 2 0 0 0-4 0v3"></path>
+                <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path>
+                <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"></path>
+              </svg>
+            </div>
+            <p class="mt-4 font-semibold">Estructura tu negocio como una empresa</p>
+          </div>
+          
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)] transition-transform hover:-translate-y-1">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-[image:var(--gradient-primary)] text-primary-foreground">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-megaphone h-6 w-6" aria-hidden="true">
+                <path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"></path>
+                <path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14"></path>
+                <path d="M8 6v8"></path>
+              </svg>
+            </div>
+            <p class="mt-4 font-semibold">Consigue nuevos clientes sin depender de amigos</p>
+          </div>
+          
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)] transition-transform hover:-translate-y-1">
+            <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-[image:var(--gradient-primary)] text-primary-foreground">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-rocket h-6 w-6" aria-hidden="true">
+                <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"></path>
+                <path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"></path>
+                <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"></path>
+              </svg>
+            </div>
+            <p class="mt-4 font-semibold">Construye un negocio listo para escalar</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 Etapas Section -->
+    <section id="incluye" class="bg-secondary/40 py-20 md:py-28">
+      <div class="mx-auto max-w-6xl px-6">
+        <div class="text-center">
+          <span class="text-sm font-bold uppercase tracking-[0.2em] text-primary">Lo que vas a aprender</span>
+          <h2 class="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold md:text-6xl">
+            6 etapas para <span class="bg-[image:var(--gradient-primary)] bg-clip-text text-transparent">crecer</span>
+          </h2>
+          <p class="mt-4 text-lg text-muted-foreground">No son recetas de jabón. Es el camino completo para construir un negocio rentable.</p>
+        </div>
+        
+        <div class="mt-14 grid gap-6 md:grid-cols-2">
+          <article class="group relative overflow-hidden rounded-3xl border border-border bg-card p-8 shadow-[var(--shadow-card)] transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-glow)]">
+            <span class="absolute right-6 top-6 font-[family-name:var(--font-display)] text-6xl font-black text-primary/10 transition-colors group-hover:text-primary/20">01</span>
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[image:var(--gradient-primary)] text-primary-foreground shadow-[var(--shadow-soft)]">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-beaker h-7 w-7" aria-hidden="true">
+                <path d="M4.5 3h15"></path>
+                <path d="M6 3v16a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V3"></path>
+                <path d="M6 14h12"></path>
+              </svg>
+            </div>
+            <h3 class="mt-5 font-[family-name:var(--font-display)] text-2xl font-bold">Etapa 1 &bull; Fabricación profesional</h3>
+            <p class="mt-3 text-muted-foreground">Fundamentos para producir jabones consistentes, seguros y vendibles.</p>
+          </article>
+          
+          <article class="group relative overflow-hidden rounded-3xl border border-border bg-card p-8 shadow-[var(--shadow-card)] transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-glow)]">
+            <span class="absolute right-6 top-6 font-[family-name:var(--font-display)] text-6xl font-black text-primary/10 transition-colors group-hover:text-primary/20">02</span>
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[image:var(--gradient-primary)] text-primary-foreground shadow-[var(--shadow-soft)]">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calculator h-7 w-7" aria-hidden="true">
+                <rect width="16" height="20" x="4" y="2" rx="2"></rect>
+                <line x1="8" x2="16" y1="6" y2="6"></line>
+                <line x1="16" x2="16" y1="14" y2="18"></line>
+                <path d="M16 10h.01"></path>
+                <path d="M12 10h.01"></path>
+                <path d="M8 10h.01"></path>
+                <path d="M12 14h.01"></path>
+                <path d="M8 14h.01"></path>
+                <path d="M12 18h.01"></path>
+                <path d="M8 18h.01"></path>
+              </svg>
+            </div>
+            <h3 class="mt-5 font-[family-name:var(--font-display)] text-2xl font-bold">Etapa 2 &bull; Costos y rentabilidad</h3>
+            <p class="mt-3 text-muted-foreground">Calcula materia prima, empaque, mano de obra y margen real por unidad.</p>
+          </article>
+          
+          <article class="group relative overflow-hidden rounded-3xl border border-border bg-card p-8 shadow-[var(--shadow-card)] transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-glow)]">
+            <span class="absolute right-6 top-6 font-[family-name:var(--font-display)] text-6xl font-black text-primary/10 transition-colors group-hover:text-primary/20">03</span>
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[image:var(--gradient-primary)] text-primary-foreground shadow-[var(--shadow-soft)]">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-building2 lucide-building-2 h-7 w-7" aria-hidden="true">
+                <path d="M10 12h4"></path>
+                <path d="M10 8h4"></path>
+                <path d="M14 21v-3a2 2 0 0 0-4 0v3"></path>
+                <path d="M6 10H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-2"></path>
+                <path d="M6 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16"></path>
+              </svg>
+            </div>
+            <h3 class="mt-5 font-[family-name:var(--font-display)] text-2xl font-bold">Etapa 3 &bull; Estructuración del negocio</h3>
+            <p class="mt-3 text-muted-foreground">Organiza tu producción, finanzas y operaciones como una empresa.</p>
+          </article>
+          
+          <article class="group relative overflow-hidden rounded-3xl border border-border bg-card p-8 shadow-[var(--shadow-card)] transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-glow)]">
+            <span class="absolute right-6 top-6 font-[family-name:var(--font-display)] text-6xl font-black text-primary/10 transition-colors group-hover:text-primary/20">04</span>
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[image:var(--gradient-primary)] text-primary-foreground shadow-[var(--shadow-soft)]">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-target h-7 w-7" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="6"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+              </svg>
+            </div>
+            <h3 class="mt-5 font-[family-name:var(--font-display)] text-2xl font-bold">Etapa 4 &bull; Posicionamiento y marca</h3>
+            <p class="mt-3 text-muted-foreground">Crea una marca diferenciada que las personas recuerden y prefieran.</p>
+          </article>
+          
+          <article class="group relative overflow-hidden rounded-3xl border border-border bg-card p-8 shadow-[var(--shadow-card)] transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-glow)]">
+            <span class="absolute right-6 top-6 font-[family-name:var(--font-display)] text-6xl font-black text-primary/10 transition-colors group-hover:text-primary/20">05</span>
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[image:var(--gradient-primary)] text-primary-foreground shadow-[var(--shadow-soft)]">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-megaphone h-7 w-7" aria-hidden="true">
+                <path d="M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"></path>
+                <path d="M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14"></path>
+                <path d="M8 6v8"></path>
+              </svg>
+            </div>
+            <h3 class="mt-5 font-[family-name:var(--font-display)] text-2xl font-bold">Etapa 5 &bull; Ventas y crecimiento</h3>
+            <p class="mt-3 text-muted-foreground">Consigue nuevos clientes de forma constante y deja de depender del boca a boca.</p>
+          </article>
+          
+          <article class="group relative overflow-hidden rounded-3xl border border-border bg-card p-8 shadow-[var(--shadow-card)] transition-[transform,box-shadow] duration-300 hover:-translate-y-1 hover:shadow-[var(--shadow-glow)]">
+            <span class="absolute right-6 top-6 font-[family-name:var(--font-display)] text-6xl font-black text-primary/10 transition-colors group-hover:text-primary/20">06</span>
+            <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-[image:var(--gradient-primary)] text-primary-foreground shadow-[var(--shadow-soft)]">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-trending-up h-7 w-7" aria-hidden="true">
+                <path d="M16 7h6v6"></path>
+                <path d="m22 7-8.5 8.5-5-5L2 17"></path>
+              </svg>
+            </div>
+            <h3 class="mt-5 font-[family-name:var(--font-display)] text-2xl font-bold">Etapa 6 &bull; Escala y sostenibilidad</h3>
+            <p class="mt-3 text-muted-foreground">Aumenta la producción y ganancias sin sacrificar calidad ni agotarte.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Por que existe Section -->
+    <section id="por-que-existe" class="relative overflow-hidden bg-[image:var(--gradient-hero)] py-20 md:py-28">
+      <div class="mx-auto max-w-4xl px-6 text-center">
+        <span class="inline-flex items-center gap-2 rounded-full bg-white/70 px-4 py-1.5 text-sm font-semibold text-primary shadow-[var(--shadow-card)] backdrop-blur">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-4 w-4" aria-hidden="true">
+            <path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path>
+            <path d="M20 2v4"></path>
+            <path d="M22 4h-4"></path>
+            <circle cx="4" cy="20" r="2"></circle>
+          </svg>
+          Por qué existe este libro
+        </span>
+        <h2 class="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold md:text-5xl">
+          El vacío que descubrimos <span class="text-primary">en el mercado</span>
+        </h2>
+        <p class="mt-6 text-lg leading-relaxed text-foreground/80 md:text-xl">
+          Analizamos decenas de cursos, talleres y programas de jabonería y siempre encontramos lo mismo:
+        </p>
+        <div class="mx-auto mt-8 grid max-w-3xl gap-3">
+          <p class="rounded-2xl bg-card px-6 py-4 text-left font-semibold shadow-[var(--shadow-card)]">✓ Todos enseñan a fabricar.</p>
+          <p class="rounded-2xl bg-card px-6 py-4 text-left font-semibold shadow-[var(--shadow-card)]">✕ Muy pocos enseñan a construir un negocio.</p>
+        </div>
+        <p class="mt-8 text-xl font-bold">Por eso nació <span class="text-primary">La Ciencia del Jabón</span>.</p>
+      </div>
+    </section>
+
+    <!-- SECCIÓN DE AUTORIDAD: EL CREADOR -->
+    <section id="autoridad" class="py-20 md:py-28 bg-secondary/20 border-t border-b border-border/50">
+      <div class="mx-auto max-w-5xl px-6">
+        <div class="grid gap-12 lg:grid-cols-12 lg:items-center">
+          <!-- Avatar / Logo Minimalista en Tonos Oscuros -->
+          <div class="lg:col-span-4 flex justify-center">
+            <div class="relative flex h-48 w-48 items-center justify-center rounded-full bg-slate-900 border-4 border-primary/20 shadow-2xl overflow-hidden">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-24 h-24 text-primary opacity-80">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v1.244c0 .41-.195.79-.537 1.025l-2.072 1.424A2.25 2.25 0 015.83 7.12v1.385c0 .41-.195.79-.537 1.025L3.104 10.95a2.25 2.25 0 00-.776 2.052v2.18c0 .41.195.79.537 1.025l2.18 1.498a2.25 2.25 0 001.218.36h1.244a2.25 2.25 0 001.697-.775l2.424-2.735a2.25 2.25 0 011.697-.775h1.244a2.25 2.25 0 011.697.775l2.424 2.735a2.25 2.25 0 001.697.775h1.244a2.25 2.25 0 001.218-.36l2.18-1.498a2.25 2.25 0 00.537-1.025v-2.18a2.25 2.25 0 00-.776-2.052l-2.18-1.498a2.25 2.25 0 00-.537-1.025V7.12a2.25 2.25 0 00-1.218-.36h-1.244a2.25 2.25 0 00-1.697.775l-2.424 2.735a2.25 2.25 0 01-1.697.775h-1.244a2.25 2.25 0 01-1.697-.775l-2.424-2.735A2.25 2.25 0 009.75 4.348V3.104z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v6m-3-3h6" />
+              </svg>
+            </div>
+          </div>
+          <!-- Copy de Autoridad -->
+          <div class="lg:col-span-8 text-left">
+            <span class="text-xs font-bold uppercase tracking-widest text-primary">El Estratega detrás del Laboratorio</span>
+            <h2 class="mt-3 font-[family-name:var(--font-display)] text-3xl font-bold text-foreground md:text-4xl">¿Quién está detrás de La Ciencia del Jabón?</h2>
+            <p class="mt-6 text-base leading-relaxed text-muted-foreground">
+              Detrás de este sistema no hay solo recetas, hay ciencia y números. Soy un estratega de negocios y experto en la formulación de perfumería artesanal y diseño de fragancias de laboratorio.
+            </p>
+            <p class="mt-4 text-base leading-relaxed text-muted-foreground">
+              Me di cuenta de que muchas artesanas crean productos increíbles, pero pierden dinero porque nadie les enseñó la estadística detrás de un negocio rentable. Uní las matemáticas exactas, el análisis de datos y la química de los ingredientes para crear este sistema, garantizando que tu trabajo artesanal se convierta en una máquina de rentabilidad.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 md:py-28 bg-background">
+      <div class="mx-auto max-w-5xl px-6">
+        <div class="text-center">
+          <span class="text-sm font-bold uppercase tracking-[0.2em] text-primary">Resolvemos tus dudas</span>
+          <h2 class="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold md:text-5xl">¿Y si esto no es para mí?</h2>
+        </div>
+        
+        <div class="mt-12 grid gap-4 md:grid-cols-2">
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)]">
+            <p class="font-bold text-primary">¿Y si soy principiante?</p>
+            <p class="mt-2 text-muted-foreground">Perfecto. La guía comienza desde cero: fabricación profesional y luego el negocio.</p>
+          </div>
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)]">
+            <p class="font-bold text-primary">¿Andas sin haber vendido nada antes?</p>
+            <p class="mt-2 text-muted-foreground">Aprenderás un sistema simple para conseguir tus primeros clientes sin depender de familiares o amigos.</p>
+          </div>
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)]">
+            <p class="font-bold text-primary">¿Y si tengo poco presupuesto?</p>
+            <p class="mt-2 text-muted-foreground">Por eso empezamos con costos y rentabilidad: cómo invertir poco obteniendo un margen real de ganancia.</p>
+          </div>
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)]">
+            <p class="font-bold text-primary">¿Y si ya he hecho otros cursos?</p>
+            <p class="mt-2 text-muted-foreground">Este no enseña más recetas. Te enseña a transformar lo que ya sabes hacer en un negocio real.</p>
+          </div>
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)]">
+            <p class="font-bold text-primary">¿Y si no tengo experiencia en negocios?</p>
+            <p class="mt-2 text-muted-foreground">Fue diseñado para artesanas, no para empresarios. Paso a paso y sin tecnicismos.</p>
+          </div>
+          <div class="rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)]">
+            <p class="font-bold text-primary">¿En cuánto tiempo veré resultados?</p>
+            <p class="mt-2 text-muted-foreground">Desde el primer módulo aplicarás la precificación correcta y dejarás de vender por debajo del costo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Oferta Section -->
+    <section id="oferta" class="px-6 py-20 md:py-28">
+      <div class="relative mx-auto max-w-4xl overflow-hidden rounded-[2.5rem] bg-[image:var(--gradient-primary)] p-1 shadow-[var(--shadow-glow)]">
+        <div class="rounded-[2.4rem] bg-card p-10 md:p-14">
+          <div class="text-center">
+            <span class="inline-flex items-center gap-2 rounded-full bg-accent/30 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-accent-foreground">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap h-3.5 w-3.5" aria-hidden="true">
+                <path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path>
+              </svg>
+              Oferta de lanzamiento · Tiempo limitado
+            </span>
+            <h2 class="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold md:text-5xl">La Ciencia del Jabón</h2>
+            <p class="mt-3 text-muted-foreground">El sistema completo para fabricar, vender y escalar.</p>
+            
+            <!-- Contador Regresivo Dinámico de 24 Horas -->
+            <div class="mt-8 mb-4 flex flex-col items-center justify-center">
+              <p class="text-xs font-bold uppercase tracking-widest text-primary mb-3">Esta oferta de lanzamiento estará activa únicamente durante los próximos 2 días (48 horas):</p>
+              <div class="flex gap-2">
+                <div class="flex flex-col items-center bg-secondary/50 rounded-xl px-3 py-2 min-w-[65px] border border-border">
+                  <span id="timer-hours" class="font-[family-name:var(--font-display)] text-2xl font-black text-foreground">47</span>
+                  <span class="text-[9px] uppercase font-bold text-muted-foreground">Horas</span>
+                </div>
+                <div class="text-2xl font-black text-muted-foreground align-middle self-center">:</div>
+                <div class="flex flex-col items-center bg-secondary/50 rounded-xl px-3 py-2 min-w-[65px] border border-border">
+                  <span id="timer-minutes" class="font-[family-name:var(--font-display)] text-2xl font-black text-foreground">59</span>
+                  <span class="text-[9px] uppercase font-bold text-muted-foreground">Minutos</span>
+                </div>
+                <div class="text-2xl font-black text-muted-foreground align-middle self-center">:</div>
+                <div class="flex flex-col items-center bg-secondary/50 rounded-xl px-3 py-2 min-w-[65px] border border-border">
+                  <span id="timer-seconds" class="font-[family-name:var(--font-display)] text-2xl font-black text-primary">59</span>
+                  <span class="text-[9px] uppercase font-bold text-muted-foreground">Segundos</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-6 flex items-end justify-center gap-3">
+              <span class="text-2xl font-medium text-muted-foreground line-through">US$47</span>
+              <span class="font-[family-name:var(--font-display)] text-6xl font-black text-primary md:text-7xl">US$19.99</span>
+            </div>
+            
+            <p class="mt-2 text-sm font-semibold text-success">Ahorras US$27 hoy · Pago único</p>
+          </div>
+          
+          <ul class="mx-auto mt-10 grid max-w-xl gap-3">
+            <li class="flex items-center gap-3 rounded-2xl bg-secondary/40 px-5 py-4">
+              <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[image:var(--gradient-primary)] text-primary-foreground">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-4 w-4" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+              </span>
+              <span class="font-semibold">Ebook completo (6 etapas de crecimiento)</span>
+            </li>
+            <li class="flex items-center gap-3 rounded-2xl bg-secondary/40 px-5 py-4">
+              <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[image:var(--gradient-primary)] text-primary-foreground">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-4 w-4" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+              </span>
+              <span class="font-semibold">Sistema de fabricación, ventas y escala</span>
+            </li>
+
+            <li class="flex items-center gap-3 rounded-2xl bg-secondary/40 px-5 py-4">
+              <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[image:var(--gradient-primary)] text-primary-foreground">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-4 w-4" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+              </span>
+              <span class="font-semibold">Acceso de por vida</span>
+            </li>
+            <li class="flex items-center gap-3 rounded-2xl bg-secondary/40 px-5 py-4">
+              <span class="flex h-7 w-7 items-center justify-center rounded-full bg-[image:var(--gradient-primary)] text-primary-foreground">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-4 w-4" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+              </span>
+              <span class="font-semibold">Actualizaciones futuras incluidas</span>
+            </li>
+          </ul>
+          
+          <div class="mt-10 flex flex-col items-center gap-4">
+            <a href="https://pay.hotmart.com/W106359729S?off=yra4f64z&checkoutMode=10" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-[image:var(--gradient-warm)] text-accent-foreground font-bold shadow-[var(--shadow-glow)] hover:scale-[1.04] transition-transform duration-300 h-14 rounded-full px-10 text-base w-full sm:w-auto">
+              Quiero escalar mi negocio hoy
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-5 w-5" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+            <div class="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium text-muted-foreground">
+              <span class="inline-flex items-center gap-1.5">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock h-3.5 w-3.5" aria-hidden="true">
+                  <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+                Pago 100% seguro vía Hotmart
+              </span>
+              <span class="inline-flex items-center gap-1.5">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap h-3.5 w-3.5" aria-hidden="true">
+                  <path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path>
+                </svg>
+                Acceso inmediato
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TARJETA DE GARANTÍA DORADA PREMIUM -->
+    <section id="garantia" class="bg-secondary/40 px-6 py-16">
+      <div class="mx-auto max-w-4xl rounded-[2.5rem] p-[3px] bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-500 shadow-[0_0_50px_0_rgba(245,158,11,0.25)]">
+        <div class="rounded-[2.4rem] bg-card p-8 md:p-12 flex flex-col items-center gap-6 md:flex-row md:text-left text-center">
+          <div class="flex h-24 w-24 shrink-0 items-center justify-center rounded-full bg-amber-500/10 text-amber-500 border-2 border-amber-500/30">
+            <!-- Sello vectorial SVG elegante -->
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-14 h-14">
+              <path d="M12 .587l3.668 7.431 8.2 1.192-5.934 5.787 1.4 8.168L12 18.896l-7.334 3.857 1.4-8.168L.132 9.41l8.2-1.192L12 .587z"/>
+            </svg>
+          </div>
+          <div>
+            <span class="inline-flex items-center gap-1.5 rounded-full bg-amber-500/15 px-3 py-1 text-xs font-bold uppercase tracking-wider text-amber-500 mb-3">Garantía Incondicional de Satisfacción</span>
+            <h3 class="font-[family-name:var(--font-display)] text-2xl font-black md:text-3xl text-foreground">7 Días Libre de Riesgo</h3>
+            <p class="mt-2 text-muted-foreground leading-relaxed">Lee, aplica y si en 7 días no sientes que tienes un plan claro para transformar tus jabones en un negocio rentable, te devolvemos el 100% de tu dinero. Sin preguntas, sin trabas. Todo el riesgo es nuestro.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-border py-8 text-center text-sm text-muted-foreground bg-background">
+      <div class="mx-auto max-w-7xl px-6">
+        <p>&copy; 2026 La Ciencia del Jabón - Todos los derechos reservados.</p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Script para el Contador Regresivo Dinámico y Traducción -->
+  <script>
+    // --- CONTADOR REGRESIVO DE 24 HORAS CON LOCALSTORAGE ---
+    function initializeCountdown() {
+      const STORAGE_KEY = 'soap_master_landing_timer_end';
+      const COUNTDOWN_DURATION = 48 * 60 * 60 * 1000; // 48 horas en milisegundos
+
+      let timerEnd = localStorage.getItem(STORAGE_KEY);
+
+      if (!timerEnd) {
+        // Si no existe, establecer el fin en 24 horas a partir de ahora
+        timerEnd = Date.now() + COUNTDOWN_DURATION;
+        localStorage.setItem(STORAGE_KEY, timerEnd);
+      } else {
+        timerEnd = parseInt(timerEnd, 10);
+        // Si por alguna razón la fecha guardada ya expiró, reiniciarla a otras 24h
+        if (Date.now() > timerEnd) {
+          timerEnd = Date.now() + COUNTDOWN_DURATION;
+          localStorage.setItem(STORAGE_KEY, timerEnd);
+        }
+      }
+
+      const hoursEl = document.getElementById('timer-hours');
+      const minutesEl = document.getElementById('timer-minutes');
+      const secondsEl = document.getElementById('timer-seconds');
+
+      function updateTimer() {
+        const now = Date.now();
+        let diff = timerEnd - now;
+
+        if (diff <= 0) {
+          // Si expira, reiniciamos el ciclo para propósitos de demostración/urgencia de 24h
+          timerEnd = Date.now() + COUNTDOWN_DURATION;
+          localStorage.setItem(STORAGE_KEY, timerEnd);
+          diff = COUNTDOWN_DURATION;
+        }
+
+        const hours = Math.floor(diff / (1000 * 60 * 60));
+        const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+        hoursEl.textContent = String(hours).padStart(2, '0');
+        minutesEl.textContent = String(minutes).padStart(2, '0');
+        secondsEl.textContent = String(seconds).padStart(2, '0');
+      }
+
+      updateTimer();
+      setInterval(updateTimer, 1000);
+    }
+
+    // --- TRADUCCIÓN DINÁMICA (PORTUGUÉS/ESPAÑOL) ---
+    // La página está en Español por defecto. Al presionar "PT" se cambiarán los textos clave.
+    const translations = {
+      es: {
+        title: "La Ciencia del Jabón — Construye un Negocio Rentable de Jabones Artesanales",
+        brand: "La Ciencia del Jabón",
+        navCta: "Quiero acceso",
+        heroSparkle: "Sistema de negocio · No es un libro de recetas",
+        heroTitle: "Aprender a hacer jabones es fácil. <span class='bg-[image:var(--gradient-primary)] bg-clip-text text-transparent'>Construir un negocio rentable</span> es lo difícil.",
+        heroSub: "Te enseñamos a hacer dinero desde casa en 30 días.",
+        heroCta: "Quiero escalar mi negocio",
+        heroSecondaryCta: "Ver todo lo que incluye",
+        heroChecks: ["Fabricar como profesional", "Calcular costos reales", "Construir tu marca", "Escalar tu producción"],
+        heroBadge: "Más de 150 páginas de estrategias, procesos y fórmulas · Incluye plantillas y sistema de negocio",
+        peeBadge: "🧪 El método de 3 pasos para vender más sin estrés",
+        peeTitle: "Producción &bull; Recetas exactas &bull; Sabe cuánto ganas",
+        peeText: "Un método diseñado para ayudarte a pasar de fabricar jabones a construir un negocio rentable y sostenible sin estrés.",
+        peeCards: ["Producción", "Recetas exactas: deja de desperdiciar ingredientes", "Sabe exactamente cuánto ganas por cada jabón"],
+        identifyEyebrow: "¿Te identificas?",
+        identifyTitle: "Si te identificas con esto,<br/><span class='text-primary'>esta guía fue creada para ti</span>",
+        identifyItems: [
+          "Ya aprendí a hacer jabones, pero vendo poco.",
+          "Mis únicos clientes son familiares o amigos.",
+          "No sé cuánto gano realmente por cada jabón.",
+          "No sé cómo hacer crecer mi negocio.",
+          "Mi emprendimiento está estancado.",
+          "Trabajo mucho y gano poco.",
+          "Ya he comprado otros cursos y sigo sin avanzar.",
+          "Quiero ingresos estables, no ventas ocasionales."
+        ],
+        identifyClose: "No estás sola. <span class='text-destructive'>El problema no es tu jabón.</span>",
+        truthEyebrow: "La verdad incómoda",
+        truthTitle: "El problema <span class='text-primary'>no es tu jabón</span>",
+        truthP1: "La mayoría de los emprendedores cree que necesita otra receta, otro aroma u otro molde. La realidad es que el producto no es el problema.",
+        truthP2: "El problema es que <span class='text-primary'>nadie te enseñó a transformar ese producto en una empresa rentable</span>.",
+        transEyebrow: "Tu transformación",
+        transTitle: "De artesana a <span class='bg-[image:var(--gradient-primary)] bg-clip-text text-transparent'>dueña de negocio</span>",
+        transBeforeTitle: "Artesana sin sistema",
+        transBeforeItems: [
+          "Ventas ocasionales y sin control",
+          "Ingresos variables e impredecibles",
+          "Cobras sin saber si estás ganando",
+          "Sin estrategia ni marca propia",
+          "Negocio estancado en el mismo punto"
+        ],
+        transAfterTitle: "Dueña de un negocio rentable",
+        transAfterItems: [
+          "Sistema de ventas constante",
+          "Ingresos previsibles todos los meses",
+          "Sabes exactamente cuánto ganas",
+          "Marca propia y diferenciada",
+          "Escalas la producción sin perder calidad"
+        ],
+        compEyebrow: "Errores comunes vs. Solución",
+        compTitle: "¿Por qué otros fracasan y cómo <br class='hidden sm:inline'/><span class='text-primary'>tú lograrás tener éxito</span>?",
+        compSub: "Comparativa directa entre el camino amateur y el método profesional.",
+        compErrTitle: "⚠️ Los Errores del Camino Tradicional",
+        compErrItems: [
+          { t: "Vender por intuición", d: "Copiar precios de competidores en redes sociales sin calcular costos reales de ingredientes, mermas o tu propia mano de obra." },
+          { t: "Depender del boca a boca", d: "Esperar que solo familiares y amigos te compren, en lugar de aprender a crear un canal de ventas activo que atraiga clientes fríos." },
+          { t: "Ser una artesana sin marca", d: "Vender tus jabones en empaques genéricos sin un posicionamiento único, obligándote a competir únicamente por precio bajo." }
+        ],
+        compSolTitle: "✅ La Solución con La Ciencia del Jabón",
+        compSolItems: [
+          { t: "Sabe exactamente cuánto ganas por cada jabón", d: "Conoce exactamente tus costos centavo a centavo con nuestra plantilla y estructura precios con el margen de ganancia real que mereces." },
+          { t: "Sistema de Atracción de Clientes", d: "Aprende estrategias probadas para posicionarte en el mercado local y online, atrayendo nuevos compradores interesados todos los días." },
+          { t: "Marca Premium Diferenciada", d: "Construye una marca memorable con un concepto diferenciado que las personas reconozcan, valoren y prefieran pagar más por ella." }
+        ],
+        conqTitle: "Deja de fabricar por hobby. <span class='text-primary'>Empieza a operar como empresa.</span>",
+        conqItems: [
+          "Calcula tus costos reales y deja de perder dinero",
+          "Define cuánto cobrar para ser rentable",
+          "Crea una marca diferenciada en el mercado",
+          "Estructura tu negocio como una empresa",
+          "Consigue nuevos clientes sin depender de amigos",
+          "Construye un negocio listo para escalar"
+        ],
+        stagesTitle: "6 etapas para <span class='bg-[image:var(--gradient-primary)] bg-clip-text text-transparent'>crecer</span>",
+        stagesSub: "No son recetas de jabón. Es el camino completo para construir un negocio rentable.",
+        stages: [
+          { t: "Etapa 1 &bull; Fabricación profesional", d: "Fundamentos para producir jabones consistentes, seguros y vendibles." },
+          { t: "Etapa 2 &bull; Costos y rentabilidad", d: "Calcula materia prima, empaque, mano de obra y margen real por unidad." },
+          { t: "Etapa 3 &bull; Estructuración del negocio", d: "Organiza tu producción, finanzas y operaciones como una empresa." },
+          { t: "Etapa 4 &bull; Posicionamiento y marca", d: "Crea una marca diferenciada que las personas recuerden y prefieran." },
+          { t: "Etapa 5 &bull; Ventas y crecimiento", d: "Consigue nuevos clientes de forma constante y deja de depender del boca a boca." },
+          { t: "Etapa 6 &bull; Escala y sostenibilidad", d: "Aumenta la producción y ganancias sin sacrificar calidad ni agotarte." }
+        ],
+        whyBadge: "Por qué existe este libro",
+        whyTitle: "El vacío que descubrimos <span class='text-primary'>en el mercado</span>",
+        whyP: "Analizamos decenas de cursos, talleres y programas de jabonería y siempre encontramos lo mismo:",
+        whyItems: [
+          "✓ Todos enseñan a fabricar.",
+          "✕ Muy pocos enseñan a construir un negocio."
+        ],
+        whyClose: "Por eso nació <span class='text-primary'>La Ciencia del Jabón</span>.",
+        faqTitle: "¿Y si esto no es para mí?",
+        faqItems: [
+          { q: "¿Y si soy principiante?", a: "Perfecto. La guía comienza desde cero: fabricación profesional y luego el negocio." },
+          { q: "¿Andas sin haber vendido nada antes?", a: "Aprenderás un sistema simple para conseguir tus primeros clientes sin depender de familiares o amigos." },
+          { q: "¿Y si tengo poco presupuesto?", a: "Por eso empezamos con costos y rentabilidad: cómo invertir poco obteniendo un margen real de ganancia." },
+          { q: "¿Y si ya he hecho otros cursos?", a: "Este no enseña más recetas. Te enseña a transformar lo que ya sabes hacer en un negocio real." },
+          { q: "¿Y si no tengo experiencia en negocios?", a: "Fue diseñado para artesanas, no para empresarios. Paso a paso y sin tecnicismos." },
+          { q: "¿En cuánto tiempo veré resultados?", a: "Desde el primer módulo aplicarás la precificación correcta y dejarás de vender por debajo del costo." }
+        ],
+        bonusEyebrow: "Regalo de Acción Rápida",
+        bonusTitle: "Llévate este Bono Exclusivo <br class='hidden sm:inline'/><span class='bg-[image:var(--gradient-primary)] bg-clip-text text-transparent'>Totalmente Gratis</span>",
+        bonusSub: "Si adquieres la guía hoy, desbloqueas de forma automática nuestro recurso financiero premium.",
+        bonusTag: "Bono #1 · Incluido Gratis",
+        bonusName: "Plantilla Inteligente de Costos y Precificación",
+        bonusDesc: "Una herramienta automatizada diseñada para artesanas. Solo ingresa el costo de tus materias primas y aceites, y la plantilla calculará automáticamente el costo exacto por barra de jabón y te sugerirá el precio de venta ideal para maximizar tus ganancias.",
+        bonusValue: "Valor regular: $19 USD",
+        bonusFree: "¡Gratis Hoy!",
+        offerBadge: "Oferta de lanzamiento · Tiempo limitado",
+        offerSub: "El sistema completo para fabricar, vender y escalar.",
+        offerSave: "Ahorras US$27 hoy · Pago único",
+        offerIncludes: [
+          "Ebook completo (6 etapas de crecimiento)",
+          "Sistema de fabricación, ventas y escala",
+          "Acceso de por vida",
+          "Actualizaciones futuras incluidas"
+        ],
+        offerCta: "Quiero escalar mi negocio hoy",
+        paySecure: "Pago 100% seguro vía Hotmart",
+        payInstant: "Acceso inmediato",
+        guarTitle: "7 Días Libre de Riesgo",
+        guarP: "Lee, aplica y si en 7 días no sientes que tienes un plan claro para transformar tus jabones en un negocio rentable, te devolvemos el 100% de tu dinero. Sin preguntas, sin trabas. Todo el riesgo es nuestro.",
+        footer: "© 2026 La Ciencia del Jabón - Todos los derechos reservados."
+      },
+      pt: {
+        title: "A Ciência do Sabão — Construa um Negócio Rentável de Sabonetes Artesanais",
+        brand: "A Ciência do Sabão",
+        navCta: "Quero acesso",
+        heroSparkle: "Sistema de negócio · Não é um livro de receitas",
+        heroTitle: "Aprender a fazer sabonetes é fácil. <span class='bg-[image:var(--gradient-primary)] bg-clip-text text-transparent'>Construir um negócio rentável</span> é o difícil.",
+        heroSub: "Te enseñamos a hacer dinero desde casa en 30 días.",
+        heroCta: "Quero escalar meu negócio",
+        heroSecondaryCta: "Ver tudo o que inclui",
+        heroChecks: ["Fabricar como profissional", "Calcular custos reais", "Construir sua marca", "Escalar sua produção"],
+        heroBadge: "Mais de 150 páginas de estratégias, fórmulas e processos · Inclui modelos, receitas e sistema de negócio",
+        peeBadge: "🧪 Baseado no Sistema P.E.E.™",
+        peeTitle: "Produção &bull; Padronização &bull; Escala",
+        peeText: "Um método desenhado para te ajudar a passar de fabricar sabonetes a construir um negócio rentável e sustentável.",
+        peeCards: ["Produção", "Padronização", "Escala"],
+        identifyEyebrow: "Você se identifica?",
+        identifyTitle: "Se você se identifica com isto,<br/><span class='text-primary'>este guia foi criado para você</span>",
+        identifyItems: [
+          "Já aprendi a fazer sabonetes, mas vendo pouco.",
+          "Meus únicos clientes são familiares ou amigos.",
+          "Não sei quanto realmente ganho por cada sabonete.",
+          "Não sei como fazer meu negócio crescer.",
+          "Meu empreendimento está estagnado.",
+          "Trabalho muito e ganho pouco.",
+          "Já comprei cursos e continuo sem avançar.",
+          "Quero renda estável, não vendas ocasionais."
+        ],
+        identifyClose: "Você não está sozinha. <span class='text-destructive'>O problema não é o seu sabonete.</span>",
+        truthEyebrow: "A verdade incômoda",
+        truthTitle: "O problema <span class='text-primary'>não é o seu sabonete</span>",
+        truthP1: "A maioria dos empreendedores acredita que precisa de outra receita, outro aroma, outro molde. A realidade é que o produto não es o problema.",
+        truthP2: "O problema é que <span class='text-primary'>ninguém te ensinou a transformar esse produto em uma empresa rentável</span>.",
+        transEyebrow: "Sua transformação",
+        transTitle: "De artesã a <span class='bg-[image:var(--gradient-primary)] bg-clip-text text-transparent'>dona de negócio</span>",
+        transBeforeTitle: "Artesã sem sistema",
+        transBeforeItems: [
+          "Vendas ocasionais e sem controle",
+          "Renda variável e imprevisível",
+          "Cobra sem saber se está lucrando",
+          "Sem estratégia nem marca",
+          "Negócio estagnado no mesmo ponto"
+        ],
+        transAfterTitle: "Dona de um negócio rentável",
+        transAfterItems: [
+          "Sistema de vendas constante",
+          "Renda previsível todo mês",
+          "Sabe exatamente quanto ganha",
+          "Marca própria e diferenciada",
+          "Escala a produção sem perder qualidade"
+        ],
+        compEyebrow: "Erros comuns vs. Solução",
+        compTitle: "Por que outros fracassam e como <br class='hidden sm:inline'/><span class='text-primary'>você terá sucesso</span>?",
+        compSub: "Comparação direta entre o caminho amador e o método profissional.",
+        compErrTitle: "⚠️ Os Erros do Caminho Tradicional",
+        compErrItems: [
+          { t: "Vender por intuição", d: "Copiar preços de concorrentes nas redes sociais sem calcular os custos reais de ingredientes, perdas ou sua própria mão de obra." },
+          { t: "Depender do boca a boca", d: "Esperar que apenas familiares e amigos comprem de você, em vez de aprender a criar um canal de vendas ativo para atrair novos clientes." },
+          { t: "Ser artesã sem marca", d: "Vender seus sabonetes em embalagens genéricas sem posicionamento único, obrigando-se a competir apenas por preço baixo." }
+        ],
+        compSolTitle: "✅ A Solução com A Ciência do Sabão",
+        compSolItems: [
+          { t: "Precisão Financeira Total", d: "Saiba exatamente seus custos centavo por centavo com nossa planilha e estruture preços com margem de lucro real." },
+          { t: "Sistema de Atração de Clientes", d: "Aprenda estratégias testadas para se posicionar no mercado local e online, atraindo novos compradores todos os dias." },
+          { t: "Marca Premium Diferenciada", d: "Construa uma marca memorável com um conceito diferenciado que as pessoas valorizem e paguem mais por ela." }
+        ],
+        conqTitle: "Pare de fabricar por hobby. <span class='text-primary'>Comece a operar como empresa.</span>",
+        conqItems: [
+          "Calcule seus custos reais e pare de perder dinheiro",
+          "Defina quanto cobrar para ser rentável",
+          "Crie uma marca diferenciada no mercado",
+          "Estruture seu negócio como uma empresa",
+          "Conquiste novos clientes sem depender de amigos",
+          "Construa um negócio pronto para escalar"
+        ],
+        stagesTitle: "6 etapas para <span class='bg-[image:var(--gradient-primary)] bg-clip-text text-transparent'>crescer</span>",
+        stagesSub: "Não são receitas. É o caminho completo para construir um negócio rentável.",
+        stages: [
+          { t: "Etapa 1 &bull; Fabricação profissional", d: "Fundamentos para produzir sabonetes consistentes, seguros e vendíveis." },
+          { t: "Etapa 2 &bull; Costos e rentabilidade", d: "Calcule matéria-prima, embalagem, mão de obra e margem real por unidade." },
+          { t: "Etapa 3 &bull; Estruturação do negócio", d: "Organize sua produção, finanças e operação como uma empresa." },
+          { t: "Etapa 4 &bull; Posicionamento e marca", d: "Crie uma marca diferenciada que as pessoas lembrem e prefiram." },
+          { t: "Etapa 5 &bull; Vendas e crescimento", d: "Conquiste novos clientes de forma constante e pare de depender do boca a boca." },
+          { t: "Etapa 6 &bull; Escala e sustentabilidade", d: "Aumente produção e renda sem sacrificar qualidade nem se esgotar." }
+        ],
+        whyBadge: "Por que este livro existe",
+        whyTitle: "A lacuna que descobrimos <span class='text-primary'>no mercado</span>",
+        whyP: "Analisamos dezenas de cursos, oficinas e programas de saboaria e sempre encontramos o mesmo:",
+        whyItems: [
+          "✓ Todos ensinam a fabricar.",
+          "✕ Pouquíssimos ensinam a construir um negócio."
+        ],
+        whyClose: "Por isso nasceu A Ciência do Sabão.",
+        faqTitle: "E se isso não for para mim?",
+        faqItems: [
+          { q: "E se eu for iniciante?", a: "Perfeito. O guia começa do zero: fabricação profissional e depois negócio." },
+          { q: "E se eu nunca vendi nada?", a: "Você vai aprender um sistema simples para conquistar seus primeiros clientes sem depender de familiares." },
+          { q: "E se eu tiver pouco orçamento?", a: "Por isso começamos por custos e rentabilidade: investir pouco com margem real." },
+          { q: "E se eu já fiz outros cursos?", a: "Este não ensina receitas. Ensina a transformar o que você já sabe em um negócio." },
+          { q: "E se eu não tiver experiência em negócios?", a: "Foi pensado para artesãs, não para empresários. Passo a passo, sem tecnicismos." },
+          { q: "Em quanto tempo verei resultados?", a: "Desde o primeiro módulo você aplica precificação correta e para de vender abaixo do custo." }
+        ],
+        bonusEyebrow: "Presente de Ação Rápida",
+        bonusTitle: "Leve este Bônus Exclusivo <br class='hidden sm:inline'/><span class='bg-[image:var(--gradient-primary)] bg-clip-text text-transparent'>Totalmente Grátis</span>",
+        bonusSub: "Se adquirir o guia hoje, desbloqueia de forma automática nosso recurso financeiro premium.",
+        bonusTag: "Bônus #1 · Incluído Grátis",
+        bonusName: "Planilha Inteligente de Custos e Precificação",
+        bonusDesc: "Uma ferramenta automatizada desenhada para artesãs. Basta inserir o custo de suas matérias-primas e óleos, e a planilha calculará automaticamente o custo exato por barra de sabonete e sugerirá o preço de venda ideal para maximizar seus lucros.",
+        bonusValue: "Valor regular: $19 USD",
+        bonusFree: "Grátis Hoje!",
+        offerBadge: "Oferta de lançamento · Tempo limitado",
+        offerSub: "O sistema completo para fabricar, vender e escalar.",
+        offerSave: "Você economiza US$27 hoje · Pagamento único",
+        offerIncludes: [
+          "Ebook completo (6 etapas de crescimento)",
+          "Sistema de fabricação, vendas e escala",
+          "Acesso vitalício",
+          "Atualizações futuras incluídas"
+        ],
+        offerCta: "Quero acesso imediato",
+        paySecure: "Pagamento 100% seguro via Hotmart",
+        payInstant: "Acesso imediato",
+        guarTitle: "Garantia de 7 dias",
+        guarP: "Leia, aplique e se em 7 dias você não sentir que tem um plano claro para transformar seus sabonetes em um negócio rentável, devolvemos 100% do seu dinheiro. Sem perguntas. O risco é todo nosso.",
+        footer: "© 2026 A Ciência do Sabão - Todos os direitos reservados."
+      }
+    };
+
+    function setLanguage(lang) {
+      if (!translations[lang]) return;
+      const dict = translations[lang];
+
+      // Guardar preferencia
+      localStorage.setItem('soap_master_landing_lang', lang);
+
+      // Actualizar meta/título
+      document.title = dict.title;
+      document.documentElement.lang = lang;
+
+      // Actualizar textos por ID o clase (Navbar removido)
+
+      // Hero
+      document.querySelector('h1').innerHTML = dict.heroTitle;
+      document.querySelector('h1 + p').innerHTML = dict.heroSub;
+      
+      // PEE section (Removido)
+
+      document.querySelector('a[href*="hotmart"]').innerHTML = dict.heroCta + ' <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-5 w-5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>';
+      document.querySelector('a[href="#incluye"]').textContent = dict.heroSecondaryCta;
+      
+      const checks = document.querySelectorAll('#hero ul.mt-8.grid li');
+      checks.forEach((li, idx) => {
+        if (dict.heroChecks[idx]) {
+          li.innerHTML = '<span class="flex h-6 w-6 items-center justify-center rounded-full bg-success/20 text-success"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-4 w-4"><path d="M20 6 9 17l-5-5"></path></svg></span>' + dict.heroChecks[idx];
+        }
+      });
+      document.querySelector('#hero .relative.mt-6 span').innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-3.5 w-3.5 text-primary"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg>' + dict.heroBadge;
+
+      // Identify
+      document.querySelector('#identifica span.tracking-\\[0\\.2em\\]').textContent = dict.identifyEyebrow;
+      document.querySelector('#identifica h2').innerHTML = dict.identifyTitle;
+      const idenCards = document.querySelectorAll('#identifica .mt-12.grid.gap-4 p');
+      idenCards.forEach((p, idx) => {
+        if (dict.identifyItems[idx]) p.textContent = dict.identifyItems[idx];
+      });
+      document.querySelector('#identifica .mt-10.text-xl').innerHTML = dict.identifyClose;
+
+      // Truth
+      const truthSec = document.getElementById('verdad');
+      truthSec.querySelector('span').textContent = dict.truthEyebrow;
+      truthSec.querySelector('h2').innerHTML = dict.truthTitle;
+      truthSec.querySelector('p.mt-6').textContent = dict.truthP1;
+      truthSec.querySelector('p.mt-4').innerHTML = dict.truthP2;
+
+      // Trans
+      const transSec = document.getElementById('transformacion');
+      transSec.querySelector('span').textContent = dict.transEyebrow;
+      transSec.querySelector('h2').innerHTML = dict.transTitle;
+      
+      const transBefore = transSec.querySelector('.border-destructive\\/30');
+      transBefore.querySelector('p').textContent = lang === 'es' ? "Antes" : "Antes";
+      transBefore.querySelector('h3').textContent = dict.transBeforeTitle;
+      transBefore.querySelectorAll('li').forEach((li, idx) => {
+        if (dict.transBeforeItems[idx]) {
+          li.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-x mt-0.5 h-5 w-5 shrink-0 text-destructive"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>' + dict.transBeforeItems[idx];
+        }
+      });
+
+      const transAfter = transSec.querySelector('.border-success\\/40');
+      transAfter.querySelector('p').textContent = lang === 'es' ? "Después" : "Depois";
+      transAfter.querySelector('h3').textContent = dict.transAfterTitle;
+      transAfter.querySelectorAll('li').forEach((li, idx) => {
+        if (dict.transAfterItems[idx]) {
+          li.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check mt-0.5 h-5 w-5 shrink-0 text-success"><path d="M20 6 9 17l-5-5"></path></svg>' + dict.transAfterItems[idx];
+        }
+      });
+
+      // Comparison (Errors vs Sol)
+      const compSec = document.getElementById('comparativa');
+      compSec.querySelector('span').textContent = dict.compEyebrow;
+      compSec.querySelector('h2').innerHTML = dict.compTitle;
+      compSec.querySelector('p').textContent = dict.compSub;
+      
+      const compErrCard = compSec.querySelector('.border-destructive\\/20');
+      compErrCard.querySelector('h3').innerHTML = dict.compErrTitle;
+      compErrCard.querySelectorAll('li').forEach((li, idx) => {
+        const item = dict.compErrItems[idx];
+        if (item) {
+          li.querySelector('h4').textContent = item.t;
+          li.querySelector('p').textContent = item.d;
+        }
+      });
+
+      const compSolCard = compSec.querySelector('.border-success\\/30');
+      compSolCard.querySelector('h3').innerHTML = dict.compSolTitle;
+      compSolCard.querySelectorAll('li').forEach((li, idx) => {
+        const item = dict.compSolItems[idx];
+        if (item) {
+          li.querySelector('h4').textContent = item.t;
+          li.querySelector('p').textContent = item.d;
+        }
+      });
+
+      // Conq
+      const conqSec = document.getElementById('conquistas');
+      conqSec.querySelector('h2').innerHTML = dict.conqTitle;
+      conqSec.querySelectorAll('.rounded-2xl.border-border p').forEach((p, idx) => {
+        if (dict.conqItems[idx]) p.textContent = dict.conqItems[idx];
+      });
+
+      // Stages
+      const stagesSec = document.getElementById('incluye');
+      stagesSec.querySelector('span').textContent = dict.stagesSub;
+      stagesSec.querySelector('h2').innerHTML = dict.stagesTitle;
+      stagesSec.querySelector('p').textContent = dict.stagesSub;
+      stagesSec.querySelectorAll('article').forEach((art, idx) => {
+        const stage = dict.stages[idx];
+        if (stage) {
+          art.querySelector('h3').innerHTML = stage.t;
+          art.querySelector('p').textContent = stage.d;
+        }
+      });
+
+      // Why
+      const whySec = document.getElementById('por-que-existe');
+      whySec.querySelector('span').innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-4 w-4"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"></path><path d="M20 2v4"></path><path d="M22 4h-4"></path><circle cx="4" cy="20" r="2"></circle></svg> ' + dict.whyBadge;
+      whySec.querySelector('h2').innerHTML = dict.whyTitle;
+      whySec.querySelector('p').textContent = dict.whyP;
+      whySec.querySelectorAll('.grid.max-w-3xl p')[0].textContent = dict.whyItems[0];
+      whySec.querySelectorAll('.grid.max-w-3xl p')[1].textContent = dict.whyItems[1];
+      whySec.querySelector('p.font-bold').innerHTML = dict.whyClose;
+
+      // FAQ
+      const faqSec = document.getElementById('faq');
+      faqSec.querySelector('span').textContent = dict.faqTitle;
+      faqSec.querySelector('h2').textContent = dict.faqTitle;
+      faqSec.querySelectorAll('.grid div').forEach((div, idx) => {
+        const item = dict.faqItems[idx];
+        if (item) {
+          div.querySelector('p.font-bold').textContent = item.q;
+          div.querySelector('p.mt-2').textContent = item.a;
+        }
+      });
+
+      // Bonos (Removido)
+
+      // Offer
+      const offerSec = document.getElementById('oferta');
+      offerSec.querySelector('span.text-accent-foreground').innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap h-3.5 w-3.5"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg> ' + dict.offerBadge;
+      offerSec.querySelector('h2').textContent = dict.brand;
+      offerSec.querySelector('h2 + p').textContent = dict.offerSub;
+      offerSec.querySelector('.text-success').textContent = dict.offerSave;
+      offerSec.querySelector('.mb-4.flex p').textContent = lang === 'es' ? "Esta oferta de lanzamiento estará activa únicamente durante los próximos 2 días (48 horas):" : "Esta oferta de lançamento estará ativa apenas durante os próximos 2 dias (48 horas):";
+      offerSec.querySelectorAll('.mb-4.flex .min-w-\\[65px\\] span:nth-child(2)')[0].textContent = lang === 'es' ? "Horas" : "Horas";
+      offerSec.querySelectorAll('.mb-4.flex .min-w-\\[65px\\] span:nth-child(2)')[1].textContent = lang === 'es' ? "Minutos" : "Minutos";
+      offerSec.querySelectorAll('.mb-4.flex .min-w-\\[65px\\] span:nth-child(2)')[2].textContent = lang === 'es' ? "Segundos" : "Segundos";
+
+      offerSec.querySelectorAll('ul li').forEach((li, idx) => {
+        if (dict.offerIncludes[idx]) {
+          li.querySelector('span.font-semibold').textContent = dict.offerIncludes[idx];
+        }
+      });
+      offerSec.querySelector('.mt-10 a').innerHTML = dict.offerCta + ' <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-5 w-5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>';
+      offerSec.querySelectorAll('.flex.flex-wrap span')[0].innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-lock h-3.5 w-3.5"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg> ' + dict.paySecure;
+      offerSec.querySelectorAll('.flex.flex-wrap span')[1].innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-zap h-3.5 w-3.5"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"></path></svg> ' + dict.payInstant;
+
+      // Guarantee
+      const guarSec = document.getElementById('garantia');
+      guarSec.querySelector('span.text-xs').textContent = lang === 'es' ? "Garantía Incondicional de Satisfacción" : "Garantia Incondicional de Satisfação";
+      guarSec.querySelector('h3').textContent = dict.guarTitle;
+      guarSec.querySelector('p').textContent = dict.guarP;
+
+      // Footer
+      document.querySelector('footer p').textContent = dict.footer;
+
+      // Actualizar estado activo en botones (removidos)
+    }
+
+    // Inicialización al cargar la página
+    document.addEventListener('DOMContentLoaded', () => {
+      initializeCountdown();
+
+      // Eventos de selector de idioma removidos
+
+      // Leer preferencia de idioma guardada o por defecto es
+      const savedLang = localStorage.getItem('soap_master_landing_lang') || 'es';
+      setLanguage(savedLang);
+
+      // --- SEGUIMIENTO DE CLICS EN BOTONES DE COMPRA (InitiateCheckout) ---
+      document.querySelectorAll('a[href*="hotmart.com"]').forEach(button => {
+        button.addEventListener('click', () => {
+          if (typeof fbq !== 'undefined') {
+            fbq('track', 'InitiateCheckout');
+          }
+        });
+      });
+
+      // --- REPRODUCTOR DE VIDEO DE BAJO IMPACTO (FACADE) ---
+      const videoWrapper = document.getElementById('video-wrapper');
+      if (videoWrapper) {
+        videoWrapper.addEventListener('click', function() {
+          videoWrapper.innerHTML = `
+            <video class="w-full h-full object-cover rounded-3xl" controls autoplay>
+              <source src="./assets/0630(1).mp4" type="video/mp4">
+              Tu navegador no soporta el reproductor de video.
+            </video>
+          `;
+          // Quitar la clase cursor-pointer y el hover una vez que se activa
+          videoWrapper.classList.remove('cursor-pointer', 'group');
+        });
+      }
+    });
+  </script>
+
+  <!-- Sticky bottom CTA on mobile -->
+  <div class="fixed bottom-4 left-4 right-4 z-50 md:hidden">
+    <a href="https://pay.hotmart.com/W106359729S?off=yra4f64z&checkoutMode=10" class="w-full inline-flex items-center justify-center gap-2 bg-[image:var(--gradient-warm)] text-accent-foreground font-bold shadow-[0_10px_30px_rgba(242,153,74,0.4)] h-14 rounded-full text-base">
+      Quiero escalar mi negocio hoy
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="h-4.5 w-4.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </a>
+  </div>
+</body>
+</html>
