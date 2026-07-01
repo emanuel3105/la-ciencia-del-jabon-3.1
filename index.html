@@ -132,15 +132,15 @@
           </p>
 
 
-          <div class="mt-8 flex flex-wrap gap-3">
-            <a href="https://pay.hotmart.com/W106359729S?off=yra4f64z&checkoutMode=10" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-[image:var(--gradient-primary)] text-primary-foreground shadow-[var(--shadow-glow)] hover:scale-[1.03] hover:shadow-[0_25px_70px_-15px_oklch(0.7_0.18_30/0.6)] transition-[transform,box-shadow] duration-300 h-14 rounded-full px-10 text-base">
+          <div class="mt-8 hidden lg:flex flex-wrap gap-3">
+            <a href="https://pay.hotmart.com/W106359729S?off=yra4f64z&checkoutMode=10" target="_blank" rel="noopener noreferrer" class="hero-cta-btn inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-[image:var(--gradient-primary)] text-primary-foreground shadow-[var(--shadow-glow)] hover:scale-[1.03] hover:shadow-[0_25px_70px_-15px_oklch(0.7_0.18_30/0.6)] transition-[transform,box-shadow] duration-300 h-14 rounded-full px-10 text-base">
               Quiero escalar mi negocio
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-5 w-5" aria-hidden="true">
                 <path d="M5 12h14"></path>
                 <path d="m12 5 7 7-7 7"></path>
               </svg>
             </a>
-            <a href="#incluye" class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground h-14 rounded-full px-10 text-base">
+            <a href="#incluye" class="hero-sec-btn inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground h-14 rounded-full px-10 text-base">
               Ver todo lo que incluye
             </a>
           </div>
@@ -199,6 +199,20 @@
               Más de 150 páginas de estrategias, procesos y fórmulas · Incluye plantillas y sistema de negocio
             </span>
           </div>
+        </div>
+        
+        <!-- Botones en versión móvil: se muestran debajo del mockup -->
+        <div class="mt-8 flex lg:hidden flex-wrap gap-3 justify-center">
+          <a href="https://pay.hotmart.com/W106359729S?off=yra4f64z&checkoutMode=10" target="_blank" rel="noopener noreferrer" class="hero-cta-btn inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 bg-[image:var(--gradient-primary)] text-primary-foreground shadow-[var(--shadow-glow)] hover:scale-[1.03] hover:shadow-[0_25px_70px_-15px_oklch(0.7_0.18_30/0.6)] transition-[transform,box-shadow] duration-300 h-14 rounded-full px-10 text-base w-full sm:w-auto">
+            Quiero escalar mi negocio
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-5 w-5" aria-hidden="true">
+              <path d="M5 12h14"></path>
+              <path d="m12 5 7 7-7 7"></path>
+            </svg>
+          </a>
+          <a href="#incluye" class="hero-sec-btn inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 border border-input bg-background shadow-sm hover:bg-accent hover:text-accent-foreground h-14 rounded-full px-10 text-base w-full sm:w-auto">
+            Ver todo lo que incluye
+          </a>
         </div>
       </div>
     </section>
@@ -1251,8 +1265,12 @@
       
       // PEE section (Removido)
 
-      document.querySelector('a[href*="hotmart"]').innerHTML = dict.heroCta + ' <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-5 w-5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>';
-      document.querySelector('a[href="#incluye"]').textContent = dict.heroSecondaryCta;
+      document.querySelectorAll('.hero-cta-btn').forEach(btn => {
+        btn.innerHTML = dict.heroCta + ' <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right h-5 w-5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>';
+      });
+      document.querySelectorAll('.hero-sec-btn').forEach(btn => {
+        btn.textContent = dict.heroSecondaryCta;
+      });
       
       const checks = document.querySelectorAll('#hero ul.mt-8.grid li');
       checks.forEach((li, idx) => {
